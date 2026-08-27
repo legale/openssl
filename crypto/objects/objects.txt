@@ -1538,7 +1538,7 @@ member-body 643 100 113 4 : classSignToolKB1 : Class of Signing Tool KB1
 member-body 643 100 113 5 : classSignToolKB2 : Class of Signing Tool KB2
 member-body 643 100 113 6 : classSignToolKA1 : Class of Signing Tool KA1
 
-#GOST R34.13-2015 Grasshopper "Kuznechik"
+#GOST R34.13-2015 Grasshopper "Kuznyechik"
 			: kuznyechik-ecb
 			: kuznyechik-ctr
 			: kuznyechik-ofb
